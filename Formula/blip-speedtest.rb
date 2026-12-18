@@ -1,26 +1,26 @@
 class BlipSpeedtest < Formula
   desc "Fast, self-contained internet speed test TUI + CLI for your terminal"
   homepage "https://github.com/picogeeks/blip"
-  version "0.7.2"
+  version "0.7.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/picogeeks/blip/releases/download/v#{version}/blip-macos-arm64"
-      sha256 "252b5aa7654cdaa86ae1660e077d398de2ad31c4d1671f105d089d95c3e1a69d"
+      sha256 "bbbaf0a6bf96b873a2c248c707290f32c863991e81a5524d9dfe534eb241b728"
     else
       url "https://github.com/picogeeks/blip/releases/download/v#{version}/blip-macos-x86_64"
-      sha256 "0d573f3c5b193bffb49708225f0fb72502ce8b8d57c3899b7ba4cc7d9ca37cd7"
+      sha256 "d88f9e339a5d832c35724e06872e1daefd3a64d36cf77ce547387d2d5630322c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/picogeeks/blip/releases/download/v#{version}/blip-linux-aarch64"
-      sha256 "6dd010ad4c81182ee5c15036c3bf698b7b43effaa44ac7d514256196ed1336d0"
+      sha256 "4c19028312dd68af88d3f8c1072c9679ec6103b465b08a16ded0a2d0d1c0351b"
     else
       url "https://github.com/picogeeks/blip/releases/download/v#{version}/blip-linux-x86_64"
-      sha256 "c5ff116535d62665332ade4b6f8467b4a92594e1b8b3cc680f991e4cccf1783d"
+      sha256 "eecdec8b69756528cd1ef99d7d1bc038e54f41bc0984d24650c5b12088f6a571"
     end
   end
 
