@@ -27,6 +27,7 @@ class BlipSpeedtest < Formula
   def install
     binary = Dir["blip-*"].first
     bin.install binary => "blip"
+    chmod 0755, bin/"blip"
     (man1/"blip.1").write Utils.safe_popen_read(bin/"blip", "--man")
   end
 
